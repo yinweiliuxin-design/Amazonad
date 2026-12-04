@@ -1,10 +1,10 @@
 import openpyxl
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
-B = "/tmp/claude-0/-home-claude/c54da192-4a1a-535e-b769-ae849e7895f0/scratchpad/"
-SP_H = [c.value for c in openpyxl.load_workbook(B+"tpl/sp.xlsx").active[1]]
-SD_H = [c.value for c in openpyxl.load_workbook(B+"tpl/sd.xlsx").active[1]]
-SB_H = [c.value for c in openpyxl.load_workbook(B+"tpl/sb.xlsx").active[1]]
+B = "/home/claude/"
+SP_H = [c.value for c in openpyxl.load_workbook("/home/claude/data/prev/sp.xlsx").active[1]]
+SD_H = [c.value for c in openpyxl.load_workbook("/home/claude/data/prev/sd.xlsx").active[1]]
+SB_H = [c.value for c in openpyxl.load_workbook("/home/claude/data/prev/sb.xlsx").active[1]]
 STRAT = "Dynamic bids - down only"
 TEXT = {"Campaign ID","Ad Group ID","Ad ID","Keyword ID","Product Targeting ID","Targeting ID","Start Date","End Date","SKU"}
 NUM = {"Bid","Ad Group Default Bid","Daily Budget","Budget"}
