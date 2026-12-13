@@ -4,7 +4,8 @@
 
 | 文档 | 用途 |
 |---|---|
-| [VELLEN 英国站 12-03 出单调整](https://claude.ai/artifact/JZKdtksKbv3SMoKQyh4kQf) | **现在以这份为准**：11-30 方案上线后的数据、4 个词加价 15%、圣诞和节礼日文件重做、回退规则 |
+| [VELLEN 英国站 12-13 出单调整](https://claude.ai/artifact/V7PGkAG7kSuUEQ5zheHudS) | **现在以这份为准**：最近两周数据、3 个词加价 15%、2 个词暂停、圣诞和节礼日文件重做、回退规则 |
+| [VELLEN 英国站 12-03 出单调整](https://claude.ai/artifact/JZKdtksKbv3SMoKQyh4kQf) | 12-03 版（文件 2–4 已被 12-13 版取代）：11-30 方案上线后的数据、4 个词加价 15%、圣诞和节礼日文件重做、回退规则 |
 | [VELLEN 英国站下阶段广告方案（11-30 版）](https://claude.ai/artifact/48RwWdZbsaPuxGwEgGcjks) | 11-30 版（文件 2、3 已被 12-03 版取代）：两款主力断货后的应急方案、之前方案的 10 处错误和改法、累计数据、3 个文件 |
 | [VELLEN 英国站广告战略逻辑（审核版）](https://claude.ai/artifact/JSLpS1QZjKJ98SPCfH6QTK) | 11-18 方案背后的逻辑，供审核 |
 | [VELLEN 英国站广告方案（11-18 出单优先版）](https://claude.ai/artifact/6L8Ffd74YLzPXoyWAo3eyv) | 11-18 版（已被 11-30 版取代）：出单优先、整个账户不亏；今天的文件逐行说明、5 个文件和每个阶段的出价、止损规则 |
